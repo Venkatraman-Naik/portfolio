@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venkatraman Naik | AI & Data Systems Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- 1. Cinematic Entry Preloader -->
+  <div id="preloader">
+    <div class="loader-box">
+      <p class="loader-kicker">VENKATRAMAN NAIK</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <div class="loader-meta">
+        <span id="loader-status">Loading portfolio...</span>
+        <span id="loader-percent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <a href="#" class="brand">VENKATRAMAN NAIK</a>
+    <nav class="nav-links">
+      <a href="#intro">INTRO</a>
+      <a href="#capabilities">SERVICES</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#play">PLAY</a>
+      <a href="#contact" class="nav-cta">CONTACT</a>
+    </nav>
+  </header>
+
+  <!-- 2. Hero Section with Your Real Photo + Particle Mesh -->
+  <section class="hero">
+    <canvas id="particle-canvas"></canvas>
+
+    <div class="hero-portrait-wrap">
+      <img src="me.png" alt="Venkatraman Naik" class="hero-portrait" />
+      <div class="portrait-vignette"></div>
+    </div>
+
+    <div class="hero-overlay">
+      <h1 class="mega-title reveal-item">PORTFOLIO</h1>
+      <p class="hero-subtitle reveal-item">
+        <span class="accent-text">AI &amp; DATA SYSTEMS ENGINEER</span> &nbsp;|&nbsp; COMPUTER SCIENCE &amp; BUSINESS SYSTEMS
+      </p>
+    </div>
+
+    <div class="scroll-hint">SCROLL TO EXPLORE &darr;</div>
+  </section>
+
+  <!-- 3. Intro Section -->
+  <section id="intro" class="section container">
+    <div class="intro-grid">
+      <h2 class="huge-heading">Intro</h2>
+      <div class="intro-card">
+        <p>
+          Computer Science &amp; Business Systems undergraduate at <strong>BMS College of Engineering</strong> (Bengaluru) specializing in <strong>Computer Vision, Database Architecture, and Analytical Problem-Solving</strong>.
+        </p>
+        <p>
+          Published AI researcher focused on building end-to-end deep learning pipelines, scalable SQL/PostgreSQL backends, and data-driven software that solves real-world operational challenges.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Interactive Tech Cloud & Numbered Services -->
+  <section id="capabilities" class="section container">
+    <div class="tech-cloud-wrapper">
+      <div class="tech-pills" id="tech-pills">
+        <span>Python</span><span>YOLOv8</span><span>3D CNN (R3D-18)</span><span>PostgreSQL</span>
+        <span>SQL</span><span>REST APIs</span><span>Power BI</span><span>Generative AI</span>
+        <span>Google Cloud</span><span>C Programming</span><span>Git &amp; GitHub</span><span>Postman</span>
+        <span>Database Design</span><span>Salesforce</span><span>HTML / CSS / JS</span><span>AutoCAD</span>
+      </div>
+      <div class="cloud-title">
+        <h2>WHAT WE<br><span>CAN DO</span></h2>
+      </div>
+    </div>
+
+    <div class="service-list">
+      <div class="service-row">
+        <span class="num">01</span>
+        <h3>COMPUTER VISION &amp; DEEP LEARNING PIPELINES</h3>
+      </div>
+      <div class="service-row">
+        <span class="num">02</span>
+        <h3>RELATIONAL DATABASE ARCHITECTURE &amp; SQL</h3>
+      </div>
+      <div class="service-row">
+        <span class="num">03</span>
+        <h3>FULL-STACK WEB &amp; REST API ENGINEERING</h3>
+      </div>
+      <div class="service-row">
+        <span class="num">04</span>
+        <h3>BUSINESS INTELLIGENCE &amp; DATA ANALYTICS</h3>
+      </div>
+      <div class="service-row">
+        <span class="num">05</span>
+        <h3>PUBLISHED AI RESEARCH &amp; SYSTEM OPTIMIZATION</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Featured Engineering Showcase -->
+  <section id="projects" class="section container">
+    <p class="section-kicker">// SELECTED DEPLOYMENTS</p>
+    <h2 class="section-heading">FEATURED ENGINEERING</h2>
+
+    <!-- Project 1 -->
+    <div class="project-showcase">
+      <div class="project-visual">
+        <div class="terminal-window">
+          <div class="terminal-bar"><span></span><span></span><span></span></div>
+          <div class="terminal-body">
+            <p class="accent">&gt; INITIALIZING YOLOv8 + R3D-18...</p>
+            <p>[INFO] Stream: CCTV_CAM_04 (30 FPS)</p>
+            <p>[TRACK] Person_ID #01, #02 locked</p>
+            <p class="warn">[ALERT] Anomaly Detected (Conf: 96.4%)</p>
+            <p>[STATUS] Published at NCDTE 2026</p>
+          </div>
+        </div>
+      </div>
+      <div class="project-info">
+        <span class="project-tag">01 / COMPUTER VISION &amp; RESEARCH</span>
+        <h3>AI Crime Detection System</h3>
+        <p>
+          End-to-end surveillance analysis system that automatically detects fight-related anomalies in real time. Combines YOLOv8 for multi-person detection/tracking with a 3D CNN (R3D-18) deep learning classifier.
+        </p>
+        <div class="project-links">
+          <a href="https://github.com/Venkatraman-Naik/Crime-detection-system" target="_blank" class="btn-solid">VIEW GITHUB &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-showcase reverse">
+      <div class="project-visual">
+        <div class="terminal-window">
+          <div class="terminal-bar"><span></span><span></span><span></span></div>
+          <div class="terminal-body">
+            <p class="accent">&gt; POST /api/v1/rides/book 201 OK</p>
+            <p>{ "ride_id": "MYUBER-8842",</p>
+            <p>&nbsp;&nbsp;"pickup": "BMSCE Bengaluru",</p>
+            <p>&nbsp;&nbsp;"db_engine": "PostgreSQL",</p>
+            <p>&nbsp;&nbsp;"status": "DRIVER_MATCHED" }</p>
+          </div>
+        </div>
+      </div>
+      <div class="project-info">
+        <span class="project-tag">02 / FULL-STACK &amp; REST APIs</span>
+        <h3>Full-Stack Ride Booking Platform</h3>
+        <p>
+          Uber-like ride booking system engineered for user registration, live trip requests, and ride lifecycle management. Built responsive UI screens connected via REST APIs to a PostgreSQL database.
+        </p>
+        <div class="project-links">
+          <a href="https://github.com/Venkatraman-Naik/MYUBER" target="_blank" class="btn-solid">VIEW GITHUB &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-showcase">
+      <div class="project-visual">
+        <div class="terminal-window">
+          <div class="terminal-bar"><span></span><span></span><span></span></div>
+          <div class="terminal-body">
+            <p class="accent">&gt; SELECT event_name, COUNT(*) FROM registrations</p>
+            <p>&nbsp;&nbsp;GROUP BY event_name;</p>
+            <p>-----------------------------------------</p>
+            <p>TechFest_2026 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| 412 participants</p>
+            <p>AI_Symposium &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| 289 participants</p>
+          </div>
+        </div>
+      </div>
+      <div class="project-info">
+        <span class="project-tag">03 / RELATIONAL DATABASE SYSTEMS</span>
+        <h3>Event Management System</h3>
+        <p>
+          Centralized relational database application for organizing college events, schedules, and participant records. Engineered normalized schemas, full CRUD operations, and end-to-end integrity testing.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research & Credentials Strip -->
+  <section class="section container">
+    <p class="section-kicker">// PUBLICATIONS &amp; CERTIFICATIONS</p>
+    <div class="credentials-grid">
+      <div class="cred-card">
+        <span class="accent">RESEARCH PAPER (NCDTE 2026)</span>
+        <h4>An End-to-End Deep Learning Pipeline for Automated Crime Detection and Alerting in CCTV Surveillance</h4>
+      </div>
+      <div class="cred-card">
+        <span class="accent">RESEARCH PAPER</span>
+        <h4>Log-Based Incident Detection for Modern IT Ecosystems: A Lightweight Approach</h4>
+      </div>
+      <div class="cred-card">
+        <span class="accent">CERTIFICATIONS</span>
+        <h4>Google Cloud Generative AI Track &bull; Oracle SQL Programming &bull; Nutanix Certified &bull; Wadhwani Entrepreneurship</h4>
+      </div>
+      <div class="cred-card">
+        <span class="accent">EDUCATION</span>
+        <h4>B.E. CSBS — BMS College of Engineering (2024–2027) &bull; Diploma Civil Eng. — RNS Polytechnic (9.64 CGPA)</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Interactive Arcade Section -->
+  <section id="play" class="section container play-section">
+    <p class="section-kicker">// INTERACTIVE SANDBOX</p>
+    <h2 class="section-heading center">BREAK IT IF YOU CAN</h2>
+    <p class="play-sub">Move your mouse or touch to control the paddle and smash the pixels.</p>
+    <div class="game-box">
+      <canvas id="game-canvas" width="800" height="360"></canvas>
+      <div class="game-controls">
+        <span id="game-score">SCORE: 0</span>
+        <button id="reset-game" class="btn-outline">RESET BRICKS</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Bold CTA Footer -->
+  <footer id="contact" class="footer container">
+    <div class="footer-grid">
+      <div class="footer-left">
+        <p class="section-kicker">// AVAILABLE FOR INTERNSHIPS &amp; COLLABORATIONS</p>
+        <h2>LET'S BUILD<br><span>INTELLIGENT</span><br>SYSTEMS.</h2>
+        <div class="footer-actions">
+          <a href="mailto:venkatraman2457@gmail.com" class="btn-solid">GET IN TOUCH &rarr;</a>
+          <button id="copy-email" class="btn-outline">COPY EMAIL</button>
+        </div>
+      </div>
+      <div class="footer-right">
+        <div class="info-block">
+          <span class="label">EMAIL</span>
+          <p>venkatraman2457@gmail.com</p>
+        </div>
+        <div class="info-block">
+          <span class="label">BASE</span>
+          <p>Bengaluru, Karnataka, India</p>
+        </div>
+        <div class="info-block">
+          <span class="label">PROFILES</span>
+          <div class="social-links">
+            <a href="https://github.com/Venkatraman-Naik" target="_blank">GITHUB</a>
+            <a href="https://www.linkedin.com/in/venkatraman-naik-9428a340a" target="_blank">LINKEDIN</a>
+            <a href="tel:+919019812704">+91 9019812704</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 VENKATRAMAN NAIK. ALL RIGHTS RESERVED.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
